@@ -1,1 +1,1 @@
-export {taskRoutes} from './routes/task.routes'
+export { taskRoutes } from './routes/task.routes'
